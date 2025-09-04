@@ -1,0 +1,13 @@
+{:paths ["src" "target"]
+ 
+ :deps
+ {
+  org.clojure/clojure {:mvn/version "1.12.2"}
+ }
+
+ :aliases
+ {
+  ;; run local Clojure
+  :dev {:deps {org.clojure/clojure {:local/root "/Users/alex.miller/code/clojure3"}}}
+ }
+}

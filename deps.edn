@@ -8,6 +8,7 @@
  :aliases
  {
   ;; run local Clojure
-  :dev {:deps {org.clojure/clojure {:local/root "/Users/alex.miller/code/clojure3"}}}
+  :dev {:deps {org.clojure/clojure {:mvn/version "1.13.0-master-SNAPSHOT"}}
+        :jvm-opts ["-Dclojure.spec.skip-macros=true"]}
  }
 }

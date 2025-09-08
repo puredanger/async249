@@ -1,4 +1,4 @@
-{:paths ["src" "target"]
+{:paths ["src" "classes"]
  
  :deps
  {

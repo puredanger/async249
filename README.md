@@ -1,8 +1,10 @@
 Repro for [ASYNC-249](https://clojure.atlassian.net/browse/ASYNC-249).
 
 ```
+rm -rf classes/*
+
 clj
 
-(binding [*compile-path* "target"] (compile 'a))
+(compile 'a)
 (load "/b")
 ```
